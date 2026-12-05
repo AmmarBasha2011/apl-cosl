@@ -1,0 +1,20 @@
+{
+  "name": "cosl",
+  "package": "cosl",
+  "version": "1.0.0",
+  "title": "مكتبة cosl — مكتبة cosl للغة APL للغة APL",
+  "description": "مكتبة cosl للغة APL. كلمات عربية للغة APL تلف حزمة cosl.",
+  "entry": "cosl_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cosl"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cosl"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cosl"
+}

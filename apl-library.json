@@ -3,7 +3,7 @@
  "package": "cosl",
  "version": "1.0.0",
  "title": "مكتبة cosl للغة APL",
- "description": "مكتبة cosl للغة APL. كلمات عربية للغة APL تلف حزمة cosl.",
+ "description": "أدوات لـ COS Lite بأسماء عربية: قواعد التنبيه والتسجيل وتحويل الأنواع.",
  "entry": "cosl_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
